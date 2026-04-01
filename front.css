@@ -1,0 +1,93 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.d2 {
+    display: flex;            /* Isso obriga os filhos a ficarem lado a lado */
+    align-items: flex-start;  /* Alinha os topos */
+    justify-content: space-between; /* Dá o espaço entre o texto e a foto */
+    gap: 30px;                /* Distância entre as duas colunas */
+    margin-top: 20px;
+}
+
+p {
+    font-family: poppins;
+    margin: 25px;
+}
+
+.d1 {
+    background-color: rgb(6, 70, 97, 1);
+    color: white;
+    padding: 20px 40px;
+}
+
+.b {
+    height: 450px;
+    width: 100%;
+}
+
+h1 {
+    margin: 25px;
+    color: rgb(6, 70, 97, 1);
+}
+
+.praiou {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+}
+
+.topicos {
+    border-radius: 10px;
+    background-color: rgba(153, 190, 223, 1);
+    padding: 15px;
+    margin: 30px;
+    width: 200px;
+    border-style: solid;
+    border-color: rgb(6, 70, 97, 1);
+}
+
+
+#topic {
+    text-align: left;
+    color: rgb(6, 70, 97, 1);
+
+}
+
+.c{
+    display: flex;
+    justify-content: center;
+}
+
+#Contato {
+    color: rgb(6, 70, 97, 1);
+    text-align: left;
+}
+
+h3{
+    padding-left: 100px;
+}
+
+#titulo{
+    color: white;
+}
+
+#loreem {
+    color: rgb(255, 255, 255);
+}
+
+.texto-agrupado {
+    flex: 1;
+    text-align: justify;
+}
+.texto-agrupado p {
+    text-align: justify;     
+    margin-bottom: 15px;      
+    line-height: 1.6;
+}
+
+#loorem {
+    color: rgb(255, 255, 255);
+}
